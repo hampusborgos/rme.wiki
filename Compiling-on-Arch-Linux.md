@@ -7,6 +7,7 @@ Install dependencies
 Everything else is the same
 ```bash
 $ git clone git@github.com:hjnilsson/rme.git
+$ cd rme
 $ mkdir build && cd build
 $ cmake ..
 $ make -j `nproc`
