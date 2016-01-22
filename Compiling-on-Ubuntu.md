@@ -2,8 +2,10 @@ Update system with
 `sudo apt-get update`
 
 Install dependencies
-`# sudo apt-get install build-essential git cmake libwxgtk2.8-dev libwxgtk2.8-dbg libboost-all-dev libgl1-mesa-dev
- libarchive-dev`
+```
+# sudo apt-get install build-essential git cmake libwxgtk2.8-dev libwxgtk2.8-dbg libboost-all-dev libgl1-mesa-dev
+ libarchive-dev
+```
 
 Everything else is the same
 ```bash
