@@ -1,3 +1,5 @@
+<span style="color:#FF0000">This guide is outdated!</span>
+
 Update system with
 `# pacman -Syu`
 
@@ -11,4 +13,5 @@ $ cd rme
 $ mkdir build && cd build
 $ cmake ..
 $ make -j `nproc`
-$ ./rme```
+$ ./rme
+```
