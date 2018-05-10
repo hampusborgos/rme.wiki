@@ -1,3 +1,7 @@
+All the information here: [https://otland.net/threads/a-comphrensive-description-of-the-otbm-format.258583/](https://otland.net/threads/a-comphrensive-description-of-the-otbm-format.258583/)
+
+Old wiki page:
+
 From https://github.com/hjnilsson/rme/issues/106
 
 Current tree structure:
