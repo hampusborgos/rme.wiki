@@ -1,4 +1,4 @@
-<span style="color:#FF0000">This guide is outdated!</span>
+## **This guide is outdated!**
 
 Update system with
 `# pacman -Syu`
