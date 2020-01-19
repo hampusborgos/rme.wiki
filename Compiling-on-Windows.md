@@ -20,6 +20,6 @@ https://gitforwindows.org/
 * Clone RME `git clone https://github.com/hjnilsson/rme.git`
 
 ### Build
-* Open `rme\vcproj\RME.sln` in Visual Studio
+* Open `C:\developer\rme\vcproj\RME.sln` in Visual Studio
 * Choose Debug/Release and x64
 * Press F5 to start debugging
