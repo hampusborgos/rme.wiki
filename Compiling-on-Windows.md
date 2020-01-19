@@ -12,7 +12,7 @@ https://gitforwindows.org/
 * Run bootstrap `./bootstrap-vcpkg.bat`
 
 ### Install dependencies
-* Run `vcpkg install wxwidgets:x64-windows boost:x64-windows libarchive:x64-windows`
+* Run `./vcpkg install wxwidgets:x64-windows boost:x64-windows libarchive:x64-windows`
 * Make libraris available to Visual Studio `vcpkg integrate install`
 
 ### Clone project
