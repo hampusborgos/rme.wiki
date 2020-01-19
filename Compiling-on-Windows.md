@@ -13,7 +13,7 @@ https://gitforwindows.org/
 
 ### Install dependencies
 * Run `./vcpkg install wxwidgets:x64-windows boost:x64-windows libarchive:x64-windows`
-* Make libraris available to Visual Studio `vcpkg integrate install`
+* Make libraris available to Visual Studio `./vcpkg integrate install`
 
 ### Clone project
 * Create and enter the directory where you want the sources `mkdir /c/developer && cd /c/developer`
