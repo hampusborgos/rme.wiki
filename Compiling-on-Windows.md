@@ -24,6 +24,4 @@ https://gitforwindows.org/
 ### Build and run
 * Open `C:\developer\rme\vcproj\RME.sln` in Visual Studio
 * Choose Debug/Release and Win32/x64 in the tool bar
-* In the menu bar - Go to _Project_ -> _RME properties..._ -> _Debugging_ -> Set _Environment_ to: `PATH=%PATH%;$(SolutionDir)..\dependencies\vs\bin`
-* Press _OK_ to save the properties
 * Press F5 to start debugging
