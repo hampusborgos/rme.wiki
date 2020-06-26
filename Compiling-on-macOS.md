@@ -12,7 +12,11 @@ git clone https://github.com/hjnilsson/rme.git
 
 Prepare build directory and build
 ```bash
-mkdir rme/build && cd rme/build && cmake .. && make -j4
+cd rme
+mkdir build
+cd build
+cmake ..
+make -j4
 ```
 Run the editor
 ```bash
