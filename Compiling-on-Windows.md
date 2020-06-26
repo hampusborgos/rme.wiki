@@ -18,10 +18,15 @@ https://gitforwindows.org/
 * Make libraris available to Visual Studio `./vcpkg integrate install`
 
 ### Clone project
-* Create and enter the directory where you want the sources `mkdir /c/developer && cd /c/developer`
+* Create and enter the directory where you want the sources
+```
+cd /c
+mkdir developer
+cd developer
+```
 * Clone RME `git clone https://github.com/hjnilsson/rme.git`
 
 ### Build and run
 * Open `C:\developer\rme\vcproj\RME.sln` in Visual Studio
-* Choose Debug/Release and Win32/x64 in the tool bar
+* Choose Debug or Release and Win32 or x64 in the toolbar
 * Press F5 to start debugging
