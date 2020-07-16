@@ -3,10 +3,14 @@ Update package index files
 sudo apt-get update
 ```
 
-
-Install dependencies
+Install dependencies (Ubuntu < 20.04)
 ```bash
 sudo apt-get install git cmake libboost-system-dev libboost-thread-dev libglu1-mesa-dev libwxgtk3.0-dev libarchive-dev freeglut3-dev libxmu-dev libxi-dev
+```
+
+Install dependencies (Ubuntu 20.04)
+```bash
+sudo apt-get install git cmake libboost-system-dev libboost-thread-dev libglu1-mesa-dev libwxgtk3.0-gtk3-dev libarchive-dev freeglut3-dev libxmu-dev libxi-dev
 ```
 
 Clone the project
