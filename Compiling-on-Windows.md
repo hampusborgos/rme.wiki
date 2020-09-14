@@ -13,8 +13,8 @@ https://gitforwindows.org/
 
 ### Install dependencies
 * Choose 32 or 64 bit or both. This will take some time so be patient.
-  * 32 bit: `./vcpkg install wxwidgets boost libarchive`
-  * 64 bit: `./vcpkg install wxwidgets:x64-windows boost:x64-windows libarchive:x64-windows`
+  * 32 bit: `./vcpkg install wxwidgets boost libarchive freeglut`
+  * 64 bit: `./vcpkg install wxwidgets:x64-windows boost:x64-windows libarchive:x64-windows freeglut:x64-windows`
 * Make libraris available to Visual Studio `./vcpkg integrate install`
 
 ### Clone project
