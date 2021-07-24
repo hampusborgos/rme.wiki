@@ -7,7 +7,7 @@ https://gitforwindows.org/
 ### Install vcpkg
 * Start Git Bash
 * Go to root directory `cd /c`
-* Clone vspkg `git clone https://github.com/Microsoft/vcpkg`
+* Clone vcpkg `git clone https://github.com/Microsoft/vcpkg`
 * Enter the directory `cd vcpkg`
 * Run bootstrap `./bootstrap-vcpkg.bat`
 
@@ -15,7 +15,7 @@ https://gitforwindows.org/
 * Choose 32 or 64 bit or both. This will take some time so be patient.
   * 32 bit: `./vcpkg install wxwidgets boost libarchive freeglut`
   * 64 bit: `./vcpkg install wxwidgets:x64-windows boost:x64-windows libarchive:x64-windows freeglut:x64-windows`
-* Make libraris available to Visual Studio `./vcpkg integrate install`
+* Make libraries available to Visual Studio `./vcpkg integrate install`
 
 ### Clone project
 * Create and enter the directory where you want the sources
@@ -24,7 +24,7 @@ cd /c
 mkdir developer
 cd developer
 ```
-* Clone RME `git clone https://github.com/hjnilsson/rme.git`
+* Clone RME `git clone https://github.com/hampusborgos/rme.git`
 
 ### Build and run
 * Open `C:\developer\rme\vcproj\RME.sln` in Visual Studio
