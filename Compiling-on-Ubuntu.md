@@ -15,7 +15,7 @@ sudo apt-get install git cmake libboost-system-dev libboost-thread-dev libglu1-m
 
 Clone the project
 ```bash
-git clone https://github.com/hjnilsson/rme.git
+git clone https://github.com/hampusborgos/rme.git
 ```
 
 Prepare build directory and build
