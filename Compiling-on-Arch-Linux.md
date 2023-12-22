@@ -1,58 +1,22 @@
 ### Acquire dependencies
-
-Ensure system is current.
-`# sudo pacman -Syu`
-
-Install requisite packages.
-`# sudo pacman -S base-devel cmake git wxgtk3 boost mesa-libgl`
-
-### Acquire the code
+Ensure your system is current & install required packages:
+```sh 
+$ sudo pacman -Syu
+$ sudo pacman -S asio base-devel cmake fmt freeglut git mesa nlohmann-json wxwidgets-gtk3 
+```
+### Clone the project
 ```sh
-$ cd ~/src # or wherever you keep your src folder
 $ git clone git@github.com:hjnilsson/rme.git
 ```
-
-### Compile standard binary
+### Building & compiling the project
 ```sh
-$ cd ~/src/rme
-$ mkdir build && cd build
-$ cmake ../ -D wxWidgets_CONFIG_EXECUTABLE:FILEPATH=/bin/wx-config-gtk3 ;
-$ make -j $(nproc)
+$ mkdir rme/build && cd rme/build && cmake .. && make -j $(nproc)
 ```
-
-### Compile release build
+If using CMake > 3.11, you might get a [warning](https://cmake.org/cmake/help/latest/policy/CMP0072.html) regarding FindOpenGL during the CMake step. To resolve this, specify the `OpenGL_GL_PREFERENCE` option when calling CMake:
 ```sh
-$ cd ~/src/rme
-$ mkdir build_release
-$ cd build_release
-$ cmake ../ \
-   -D CMAKE_BUILD_TYPE:STRING=RELEASE \
-   -D CMAKE_CXX_FLAGS:STRING="-march=native" \
-   -D OpenGL_GL_PREFERENCE:STRING=GLVND \
-   -D wxWidgets_CONFIG_EXECUTABLE:FILEPATH=/bin/wx-config-gtk3 ;
-$ make -j $(nproc)
+$ cmake .. -D OpenGL_GL_PREFERENCE:STRING=GLVND ...
 ```
-
-### Compile debug build
-```sh
-$ cd ~/src/rme
-$ mkdir build_release
-$ cd build_release
-$ cmake ../ \
-   -D CMAKE_BUILD_TYPE:STRING=DEBUG \
-   -D CMAKE_CXX_FLAGS:STRING="-mtune=native" \
-   -D OpenGL_GL_PREFERENCE:STRING=GLVND \
-   -D wxWidgets_CONFIG_EXECUTABLE:FILEPATH=/bin/wx-config-gtk3 ;
-$ make -j $(nproc)
-```
-
 ### Running Remere's Map Editor
-After your chosen build is complete the rme binary will be in the build directory with execute bit already set. You may launch it from here.
-
-### Updating build
 ```sh
-$ cd ~/src/rme
-$ rm -fv $(pwd)/build*/*
-$ git pull
+$ ./rme
 ```
-From here, `cd` into your chosen build directory and run the corresponding `cmake` and `make` commands again.
