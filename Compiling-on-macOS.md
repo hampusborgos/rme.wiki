@@ -20,7 +20,6 @@ vcpkg install nlohmann-json
 vcpkg install wxWidgets
 ```
 
-Install dependencies
 
 Clone the project
 ```bash
