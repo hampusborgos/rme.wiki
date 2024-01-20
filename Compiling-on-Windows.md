@@ -24,7 +24,7 @@ cd /c
 mkdir developer
 cd developer
 ```
-* Clone RME `git clone https://github.com/OTAcademy/RME.git`
+* Clone RME `git clone https://github.com/hampusborgos/rme.git`
 
 ### Build and run
 * Open `C:\developer\rme\vcproj\RME.sln` in Visual Studio
