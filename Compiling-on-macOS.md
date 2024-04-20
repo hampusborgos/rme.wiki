@@ -2,7 +2,7 @@ Install the package manager Homebrew: http://brew.sh
 
 Install dependencies
 ```bash
-brew install git cmake wxmac boost libarchive vcpkg
+brew install git cmake wxmac boost libarchive vcpkg pkg-config
 ```
 
 Install vcpkg (required by rme's dependencies)
@@ -10,7 +10,6 @@ Install vcpkg (required by rme's dependencies)
 git clone https://github.com/microsoft/vcpkg
 cd vcpkg
 ./bootstrap-vcpkg.sh
-cd ..
 ```
 
 Install C++ dependencies
@@ -31,7 +30,7 @@ Prepare build directory and build
 cd rme
 mkdir build
 cd build
-cmake -DCMAKE_TOOLCHAIN_FILE=../../vcpkg/scripts/buildsystems/vcpkg.cmake ..
+cmake -DCMAKE_TOOLCHAIN_FILE=$VCPKG_ROOT/scripts/buildsystems/vcpkg.cmake ..
 make -j4
 ```
 Run the editor
