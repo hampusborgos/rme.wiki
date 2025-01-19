@@ -13,6 +13,12 @@ Install dependencies (Ubuntu 20.04)
 sudo apt-get install git cmake libasio-dev nlohmann-json3-dev libfmt-dev libglu1-mesa-dev libwxgtk3.0-gtk3-dev libarchive-dev freeglut3-dev libxmu-dev libxi-dev
 ```
 
+Install dependencies (Ubuntu 22.04)
+```bash
+sudo apt-get install git cmake libasio-dev nlohmann-json3-dev libfmt-dev libglu1-mesa-dev libwxgtk3.2-dev libarchive-dev freeglut3-dev libxmu-dev libxi-dev
+```
+
+
 Clone the project
 ```bash
 git clone https://github.com/hampusborgos/rme.git
