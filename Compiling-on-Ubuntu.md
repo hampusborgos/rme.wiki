@@ -15,7 +15,7 @@ sudo apt-get install git cmake libasio-dev nlohmann-json3-dev libfmt-dev libglu1
 
 Install dependencies (Ubuntu 22.04)
 ```bash
-sudo apt-get install git cmake libasio-dev nlohmann-json3-dev libfmt-dev libglu1-mesa-dev libwxgtk3.2-dev libarchive-dev freeglut3-dev libxmu-dev libxi-dev
+sudo apt-get install git cmake libasio-dev nlohmann-json3-dev libfmt-dev libglu1-mesa-dev libwxgtk3.2-dev libarchive-dev freeglut3-dev libxmu-dev libxi-dev libboost-thread-dev
 ```
 
 
